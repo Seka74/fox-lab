@@ -1,7 +1,9 @@
 {
-  "version": "1.0.0",
-  "mandatory": false,
-  "pageUrl": "https://seka74.github.io/fox-lab/",
-  "downloadUrl": "https://github.com/Seka74/fox-lab/releases/latest/download/FOX_Lab_Setup_v1.0.0.exe",
-  "notes": "الإصدار الرسمي الأول من FOX Lab v1.0.0 — أوفلاين 100% + إعداد Xprinter الفوري + متابعة FOX Live."
+  "version": "2.0.0",
+  "file": "FOX_Lab_Setup_v2.0.0.exe",
+  "sizeMB": 23.85,
+  "bytes": 25012855,
+  "sha256": "9b7658eedb446199153d0bbfc090d7afeda4c55231ab37a5633a6d038a4265a1",
+  "downloadUrl": "https://github.com/Seka74/fox-lab/releases/download/v2.0.0/FOX_Lab_Setup_v2.0.0.exe",
+  "updatedAt": "2026-12-21T14:42:49.294Z"
 }
